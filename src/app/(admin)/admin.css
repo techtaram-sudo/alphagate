@@ -1,0 +1,100 @@
+[data-admin="true"] {
+  --admin-sidebar-bg: #0c1452;
+  --admin-sidebar-border: #182a8f;
+  --admin-sidebar-text: #bcd4ff;
+  --admin-sidebar-muted: #5990ff;
+  --admin-sidebar-hover: rgba(255, 255, 255, 0.06);
+  --admin-sidebar-active: #1a44f5;
+
+  --admin-bg: #0f172a;
+  --admin-bg-card: #1e293b;
+  --admin-bg-elevated: #334155;
+  --admin-border: #334155;
+  --admin-border-subtle: rgba(148, 163, 184, 0.16);
+
+  --admin-text: #f1f5f9;
+  --admin-text-secondary: #94a3b8;
+  --admin-text-muted: #475569;
+
+  --admin-accent: #06b6d4;
+  --admin-primary: #1a44f5;
+  --admin-primary-hover: #1333e1;
+
+  --admin-success: #10b981;
+  --admin-warning: #f59e0b;
+  --admin-error: #ef4444;
+}
+
+[data-admin="true"] .admin-panel {
+  background: linear-gradient(
+    180deg,
+    rgba(30, 41, 59, 0.96) 0%,
+    rgba(15, 23, 42, 0.96) 100%
+  );
+  border: 1px solid var(--admin-border-subtle);
+  box-shadow: 0 20px 40px rgba(2, 6, 23, 0.28);
+}
+
+[data-admin="true"] .admin-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.28) transparent;
+}
+
+[data-admin="true"] .admin-scrollbar::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+[data-admin="true"] .admin-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 999px;
+}
+
+[data-admin="true"] .admin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+[data-admin="true"] .admin-grid {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+[data-admin="true"] .admin-richtext .ProseMirror {
+  min-height: 280px;
+  outline: none;
+  color: var(--admin-text);
+}
+
+[data-admin="true"] .admin-richtext .ProseMirror p.is-editor-empty:first-child::before {
+  color: var(--admin-text-muted);
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+
+[data-admin="true"] .admin-richtext .ProseMirror h1,
+[data-admin="true"] .admin-richtext .ProseMirror h2,
+[data-admin="true"] .admin-richtext .ProseMirror h3 {
+  font-family: var(--font-display), sans-serif;
+  color: var(--admin-text);
+}
+
+[data-admin="true"] .admin-richtext .ProseMirror a {
+  color: #8eb8ff;
+  text-decoration: underline;
+}
+
+[data-admin="true"] .admin-richtext .ProseMirror ul,
+[data-admin="true"] .admin-richtext .ProseMirror ol {
+  padding-left: 1.5rem;
+}
+
+[data-admin="true"] .admin-richtext .ProseMirror blockquote {
+  border-left: 3px solid rgba(142, 184, 255, 0.4);
+  color: var(--admin-text-secondary);
+  margin-left: 0;
+  padding-left: 1rem;
+}

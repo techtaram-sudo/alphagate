@@ -1,0 +1,24 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#091427"/>
+  <rect x="40" y="40" width="1520" height="820" rx="36" fill="#102042" stroke="#2D416A"/>
+  <circle cx="1260" cy="180" r="220" fill="#244CFF" fill-opacity="0.32"/>
+  <circle cx="300" cy="720" r="240" fill="#19C3FF" fill-opacity="0.22"/>
+  <rect x="118" y="124" width="444" height="244" rx="28" fill="#0A1224" fill-opacity="0.82" stroke="#31476E"/>
+  <rect x="610" y="164" width="360" height="160" rx="28" fill="#0A1224" fill-opacity="0.74" stroke="#31476E"/>
+  <rect x="1030" y="164" width="430" height="310" rx="28" fill="#0A1224" fill-opacity="0.72" stroke="#31476E"/>
+  <rect x="118" y="420" width="720" height="290" rx="32" fill="#0A1224" fill-opacity="0.76" stroke="#31476E"/>
+  <rect x="882" y="530" width="578" height="180" rx="32" fill="#0A1224" fill-opacity="0.74" stroke="#31476E"/>
+  <path d="M1280 244L1192 300V408L1280 458L1368 408V300L1280 244Z" stroke="#73E4FF" stroke-width="18"/>
+  <path d="M1280 244V352M1192 300L1280 352L1368 300M1280 352V458" stroke="#73E4FF" stroke-width="12"/>
+  <circle cx="324" cy="233" r="18" fill="#53B3FF"/>
+  <circle cx="384" cy="233" r="18" fill="#53B3FF" fill-opacity="0.8"/>
+  <circle cx="444" cy="233" r="18" fill="#53B3FF" fill-opacity="0.6"/>
+  <path d="M198 580H762" stroke="#3D6FFF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M198 628H642" stroke="#3D6FFF" stroke-width="8" stroke-linecap="round" stroke-opacity="0.7"/>
+  <path d="M198 676H520" stroke="#3D6FFF" stroke-width="8" stroke-linecap="round" stroke-opacity="0.5"/>
+  <text x="164" y="204" fill="white" font-family="sans-serif" font-size="78" font-weight="700">Blockchain</text>
+  <text x="164" y="286" fill="#AFC4FF" font-family="sans-serif" font-size="38">Launch systems, smart contract flows, and operational visibility.</text>
+  <text x="164" y="520" fill="white" font-family="sans-serif" font-size="48" font-weight="600">Execution that keeps strategy real</text>
+  <text x="930" y="612" fill="white" font-family="sans-serif" font-size="44" font-weight="600">Token operations</text>
+  <text x="930" y="662" fill="#C7D9FF" font-family="sans-serif" font-size="30">Investor onboarding, dashboards, and release-ready workflows.</text>
+</svg>

@@ -1,0 +1,27 @@
+# AlphaGate
+> AlphaGate is a full-stack blockchain development, Web3 marketing, and IT services company with offices in Udaipur, India and Hoboken, NJ, USA.
+
+AlphaGate specializes in building and marketing digital products for the blockchain and Web3 ecosystem, as well as providing IT and digital services to clients worldwide.
+
+## Services
+- Blockchain Development: DeFi protocols, NFT marketplaces, crypto exchanges, smart contracts, token development
+- Web3 Marketing: ICO marketing, NFT campaigns, token marketing, crypto PR, community management
+- SEO Services: Technical SEO, AI/GEO optimization, local SEO, content strategy
+- Digital Marketing: PPC, social media, content marketing, email marketing
+- Web Development: React/Next.js, e-commerce, custom web apps, API development
+- Mobile App Development: iOS, Android, React Native, Flutter
+- AI & ML Development: Custom AI agents, ML models, data annotation, AI integration
+- Whitepaper Writing: Crypto whitepapers, pitch decks, litepapers, technical docs
+
+## Company
+- Founded: 2018 | Team: 30+ | Projects: 50+ | Countries: 15+
+- India HQ: 113, Chandra Plaza, Mewar Circle Shobhagpura, Udaipur, Rajasthan 313001
+- USA Office: 56 Newark St, Hoboken, New Jersey 07030
+- Contact: info@alphagate.in | +91 9521389201
+
+## Key URLs
+- /services/blockchain-development — Blockchain development
+- /services/web3-marketing — Web3 marketing
+- /blog — Insights and articles
+- /contact — Project inquiry
+- /llms-full.txt — Extended AI context

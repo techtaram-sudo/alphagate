@@ -1,0 +1,27 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#08111F"/>
+  <rect x="48" y="48" width="1504" height="804" rx="38" fill="#0E1A31" stroke="#30415D"/>
+  <circle cx="1380" cy="150" r="180" fill="#285BFF" fill-opacity="0.28"/>
+  <circle cx="240" cy="160" r="160" fill="#1AD2B8" fill-opacity="0.2"/>
+  <rect x="116" y="126" width="554" height="260" rx="30" fill="#0B1422" fill-opacity="0.82" stroke="#30415D"/>
+  <rect x="720" y="126" width="280" height="260" rx="30" fill="#0B1422" fill-opacity="0.76" stroke="#30415D"/>
+  <rect x="1042" y="126" width="440" height="260" rx="30" fill="#0B1422" fill-opacity="0.76" stroke="#30415D"/>
+  <rect x="116" y="438" width="900" height="300" rx="34" fill="#0B1422" fill-opacity="0.78" stroke="#30415D"/>
+  <rect x="1060" y="438" width="422" height="300" rx="34" fill="#0B1422" fill-opacity="0.78" stroke="#30415D"/>
+  <path d="M220 668C308 590 392 602 470 556C544 512 590 430 684 410C752 396 826 410 910 336" stroke="#7BF6D2" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="220" cy="668" r="16" fill="#7BF6D2"/>
+  <circle cx="470" cy="556" r="16" fill="#7BF6D2"/>
+  <circle cx="684" cy="410" r="16" fill="#7BF6D2"/>
+  <circle cx="910" cy="336" r="16" fill="#7BF6D2"/>
+  <rect x="770" y="192" width="180" height="42" rx="21" fill="#2452FF"/>
+  <rect x="770" y="254" width="120" height="22" rx="11" fill="#84A4FF"/>
+  <rect x="770" y="292" width="156" height="22" rx="11" fill="#84A4FF" fill-opacity="0.75"/>
+  <rect x="1100" y="208" width="300" height="22" rx="11" fill="#9BE7FF"/>
+  <rect x="1100" y="252" width="244" height="22" rx="11" fill="#9BE7FF" fill-opacity="0.75"/>
+  <rect x="1100" y="296" width="200" height="22" rx="11" fill="#9BE7FF" fill-opacity="0.55"/>
+  <text x="164" y="208" fill="white" font-family="sans-serif" font-size="76" font-weight="700">Growth</text>
+  <text x="164" y="286" fill="#C4D7FF" font-family="sans-serif" font-size="38">Campaign systems, reporting discipline, and activation-focused operations.</text>
+  <text x="164" y="512" fill="white" font-family="sans-serif" font-size="48" font-weight="600">Command center for the first 90 days</text>
+  <text x="1100" y="518" fill="white" font-family="sans-serif" font-size="42" font-weight="600">Weekly review rhythm</text>
+  <text x="1100" y="574" fill="#C4D7FF" font-family="sans-serif" font-size="30">Source quality, activation, retention, and follow-up ownership in one view.</text>
+</svg>

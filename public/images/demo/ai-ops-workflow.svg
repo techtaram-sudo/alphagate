@@ -1,0 +1,26 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#07101D"/>
+  <rect x="44" y="44" width="1512" height="812" rx="40" fill="#0C1830" stroke="#324360"/>
+  <circle cx="1320" cy="710" r="240" fill="#264BFF" fill-opacity="0.28"/>
+  <circle cx="280" cy="180" r="220" fill="#22D6FF" fill-opacity="0.22"/>
+  <rect x="118" y="122" width="510" height="286" rx="32" fill="#0A1220" fill-opacity="0.82" stroke="#324360"/>
+  <rect x="676" y="122" width="806" height="286" rx="32" fill="#0A1220" fill-opacity="0.76" stroke="#324360"/>
+  <rect x="118" y="458" width="420" height="252" rx="32" fill="#0A1220" fill-opacity="0.76" stroke="#324360"/>
+  <rect x="584" y="458" width="420" height="252" rx="32" fill="#0A1220" fill-opacity="0.76" stroke="#324360"/>
+  <rect x="1050" y="458" width="432" height="252" rx="32" fill="#0A1220" fill-opacity="0.76" stroke="#324360"/>
+  <path d="M834 224C834 186.445 864.445 156 902 156H1256C1293.56 156 1324 186.445 1324 224V306C1324 343.555 1293.56 374 1256 374H902C864.445 374 834 343.555 834 306V224Z" stroke="#6FE6FF" stroke-width="14"/>
+  <path d="M902 268H1256" stroke="#6FE6FF" stroke-width="10"/>
+  <path d="M332 560H436" stroke="#7A8BFF" stroke-width="16" stroke-linecap="round"/>
+  <path d="M798 560H902" stroke="#7A8BFF" stroke-width="16" stroke-linecap="round"/>
+  <path d="M1264 560H1368" stroke="#7A8BFF" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="384" cy="602" r="54" stroke="#7A8BFF" stroke-width="14"/>
+  <circle cx="850" cy="602" r="54" stroke="#7A8BFF" stroke-width="14"/>
+  <circle cx="1316" cy="602" r="54" stroke="#7A8BFF" stroke-width="14"/>
+  <text x="164" y="208" fill="white" font-family="sans-serif" font-size="76" font-weight="700">AI Ops</text>
+  <text x="164" y="286" fill="#C7D8FF" font-family="sans-serif" font-size="38">Copilots, internal workflows, and search-ready knowledge systems.</text>
+  <text x="164" y="520" fill="white" font-family="sans-serif" font-size="44" font-weight="600">Capture</text>
+  <text x="630" y="520" fill="white" font-family="sans-serif" font-size="44" font-weight="600">Orchestrate</text>
+  <text x="1096" y="520" fill="white" font-family="sans-serif" font-size="44" font-weight="600">Deliver</text>
+  <text x="724" y="210" fill="white" font-family="sans-serif" font-size="48" font-weight="600">Workflow intelligence layer</text>
+  <text x="724" y="272" fill="#C7D8FF" font-family="sans-serif" font-size="30">Structured prompts, review loops, and knowledge that stays usable.</text>
+</svg>

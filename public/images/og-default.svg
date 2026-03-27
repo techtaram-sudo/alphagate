@@ -1,0 +1,9 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#081121"/>
+  <circle cx="184" cy="136" r="210" fill="#1A44F5" fill-opacity="0.18"/>
+  <circle cx="1048" cy="510" r="220" fill="#06B6D4" fill-opacity="0.16"/>
+  <path d="M102 452L277 128H355L530 452H420L385 381H248L213 452H102Z" fill="white"/>
+  <path d="M281 310H352L317 216L281 310Z" fill="#081121"/>
+  <text x="604" y="248" fill="white" font-family="Outfit, sans-serif" font-size="74" font-weight="700">AlphaGate</text>
+  <text x="604" y="324" fill="#A5B4FC" font-family="Source Sans 3, sans-serif" font-size="30">Blockchain Development, Web3 Marketing &amp; AI Solutions</text>
+</svg>
