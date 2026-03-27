@@ -1,0 +1,11 @@
+.git
+.next
+node_modules
+.tmp-pg
+.postgresql16-data
+alphagate-scaffold
+.env
+.env.local
+*.log
+auth-cookies*.txt
+tsconfig.tsbuildinfo
